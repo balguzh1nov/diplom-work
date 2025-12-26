@@ -1,0 +1,7 @@
+{
+  "name": "Code AI",
+  "description": "An advanced AI-powered programming education platform featuring bento-grid layouts, personalized roadmaps, and a real-time AI tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
